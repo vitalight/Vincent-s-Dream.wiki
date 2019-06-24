@@ -1,0 +1,1 @@
+* `SetActorScale()` doesn't work when `Physics.SimulatePhysics` is set to true.
