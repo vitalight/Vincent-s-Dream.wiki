@@ -1,3 +1,5 @@
+需求文档：https://github.com/zrdumped/Vincent-s-Dream/blob/master/Scripture.MD
+
 ## 作业提交
 
 * 提交链接：http://pan.si.sjtu.edu.cn/u/d/adbcb46fe1c2470f9e20/
