@@ -23,5 +23,6 @@
 ## 艺术效果
 
 * 声音
+  * [格式转换](https://audio.online-convert.com/convert-to-wav): 采样率选22.05khz
   * [脚步声](https://www.youtube.com/watch?v=XgMk2dYtGxA)
 
