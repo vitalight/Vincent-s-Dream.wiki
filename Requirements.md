@@ -20,3 +20,8 @@
   * [How To Outline Objects](https://www.youtube.com/watch?v=9fxnv2ccklg&t=20s)
   * 中心正对时，显示边框。边框粗细效果和Unreal editor一致，并且有Bloom效果。
 
+## 艺术效果
+
+* 声音
+  * [脚步声](https://www.youtube.com/watch?v=XgMk2dYtGxA)
+
